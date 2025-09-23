@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"hud",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"hud",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

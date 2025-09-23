@@ -1,0 +1,3 @@
+*.gml linguist-language=GameMakerLanguage
+
+*.y linguist-vendored
